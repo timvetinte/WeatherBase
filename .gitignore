@@ -33,5 +33,6 @@ build/
 .vscode/
 
 ### Lokala filer ###
-README.md
+notes.md
+Claude outputs/
 .env
