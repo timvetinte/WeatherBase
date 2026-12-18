@@ -40,7 +40,11 @@ public class SmhiClient {
         }
 
 
-        //Måste göras klart
+        return parseCsv(csv);
+    }
+
+
+    List<SmhiObservation> parseCsv(String csv) {
         return csv.lines().map(line -> line.split(";"))
                 .filter(parts -> parts.length >= 5 && parts[2]
                         .matches("\\d{4}-\\d{2}-\\d{2}"))
